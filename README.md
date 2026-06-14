@@ -9,4 +9,4 @@ basit bi organizer
     go build -o ~/.local/bin/organizer
 
 # kullanım
-  organizer <dosya>
+  organizer <dosya uzantısı>
